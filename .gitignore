@@ -1,0 +1,18 @@
+# Credentials & Secrets
+.env
+google-service-account.json
+websitalk-80f474d87ea3.json
+*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files - ignore large files only
+data/*.jsonl
+
+# Virtual environment
+venv/
+.venv/
+env/
